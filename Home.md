@@ -1,0 +1,1 @@
+The only issue I see with this branch at this moment is that sites can use "bit.ly" style links which won't be detected by the giant OR statement in facebook.js. For example, if clickhole.com uses clckhl.co (as it sometimes does), it won't be tagged as a satirical site. I imagine fake news sites can (and will) adopt similar strategies.
